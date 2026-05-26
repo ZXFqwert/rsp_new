@@ -1,0 +1,9 @@
+numpy
+openai
+python-dotenv
+rank-bm25
+scikit-learn
+transformers
+torch
+datasets
+

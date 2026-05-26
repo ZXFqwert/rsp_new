@@ -1,0 +1,10 @@
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*.pyo
+*.log
+*.npy
+data/**/*_gsi_*.jsonl
+node_modules/
+
